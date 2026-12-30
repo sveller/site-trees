@@ -1,0 +1,6 @@
+AGENTS.md
+*.xpi
+*.zip
+*.log
+__pycache__/
+.env*
